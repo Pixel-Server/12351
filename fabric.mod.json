@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kbmenu",
+  "version": "${version}",
+  "name": "KB Menu (Knockback Displacement)",
+  "description": "Automatisches Knockback Displacement: Taste druecken, kurz nach hinten/links/rechts drehen, zurueck und zuschlagen. Einstellungen mit /kbmenu.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.kbmenu.KbMenuMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
